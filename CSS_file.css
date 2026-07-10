@@ -1,0 +1,158 @@
+/* Global */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: #1a1a1a;
+}
+
+.section-title {
+    font-weight: 700;
+    margin-bottom: 24px;
+}
+
+/* Navbar */
+.navbar-brand img {
+    display: block;
+}
+
+.navbar {
+    background-color: #041931 !important;
+}
+
+.navbar-brand,
+.nav-link {
+    color: #C4B8B1 !important;
+}
+
+.nav-link:hover {
+    color: #ffffff !important;
+}
+
+/* Buttons */
+.btn-hero {
+    background-color: #041931;
+    color: #C4B8B1;
+    border: none;
+    padding: 10px 26px;
+    border-radius: 30px;
+    font-weight: 600;
+    margin-inline-end: 10px;
+}
+
+.btn-hero:hover {
+    background-color: #0a2a4a;
+    color: #ffffff;
+}
+
+.btn-hero-outline {
+    border: 2px solid #041931;
+    color: #041931;
+    padding: 10px 26px;
+    border-radius: 30px;
+    font-weight: 600;
+}
+
+.btn-hero-outline:hover {
+    background-color: #041931;
+    color: #C4B8B1;
+}
+
+/* Hero */
+.hero {
+    padding: 100px 0 70px;
+    background-color: #f7f5f2;
+}
+
+.hero-title {
+    font-weight: 800;
+    margin-bottom: 18px;
+    color: #041931;
+}
+
+.hero-text {
+    color: #4a4a4a;
+    margin-bottom: 28px;
+    max-width: 520px;
+}
+
+.hero-img {
+    border-radius: 16px;
+    border: 6px solid #041931;
+}
+
+/* About me */
+.about {
+    padding: 80px 0;
+    background: #ffffff;
+}
+
+/* Skills */
+.skills {
+    padding: 80px 0;
+    background-color: #f7f5f2;
+}
+
+.skill-card {
+    border: none;
+    border-radius: 14px;
+    box-shadow: 0 6px 20px rgba(4, 25, 49, 0.08);
+    transition: transform .2s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-6px);
+}
+
+/* Experience */
+.Experience {
+    padding: 80px 0;
+    background: #ffffff;
+}
+
+.project-card {
+    border: none;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 6px 20px rgba(4, 25, 49, 0.08);
+    transition: transform .2s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+}
+
+/* ===== Contact / Form ===== */
+.contact {
+    padding: 90px 0;
+    background-color: #f7f5f2;
+}
+
+/* Footer */
+.footer {
+    background-color: #041931;
+    color: #C4B8B1;
+    padding: 30px 0;
+}
+
+.footer .navbar-brand {
+    color: #C4B8B1 !important;
+    font-weight: 700;
+}
+
+.footer-social {
+    display: flex;
+    gap: 20px;
+}
+
+.footer-social a {
+    color: #C4B8B1;
+    text-decoration: none;
+}
+
+.footer-social a:hover {
+    color: #ffffff;
+}
+
+.footer-copy {
+    font-size: 0.85rem;
+    opacity: 0.8;
+}
